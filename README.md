@@ -6,7 +6,7 @@ An interactive dashboard for evaluating a banking AI voice agent, built from the
 
 ## What it shows
 - Risk distribution and severity by evaluation layer
-- LLM-as-Judge verdicts (Gemma) for intent, consistency, pushback handling, resolution and unsupported claims
+- LLM-as-Judge verdicts (Gemma 3 4B IT) for intent, consistency, pushback handling, resolution and unsupported claims
 - Deterministic rule violations
 - Banking policy compliance, such as never asking for an OTP, PIN, CVV or password
 - Conversation drill-down with the evidence behind each flag
@@ -21,10 +21,5 @@ An interactive dashboard for evaluating a banking AI voice agent, built from the
 The dashboard uses 100 synthetic call transcripts. No real customer data is included.
 
 ## Built with
-Python, pandas, HTML
+Python, HTML
 
-## Rebuild the dashboard
-```bash
-pip install pandas
-python build_dashboard.py --input-dir path/to/csvs --out-dir dashboard_output
-```
