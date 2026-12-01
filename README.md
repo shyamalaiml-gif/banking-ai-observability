@@ -41,4 +41,7 @@ Results are saved per month under `output/monthly/<YYYY-MM>/`, along with the en
 The dashboard uses synthetic call transcripts (100 calls for Jan 2026 and 30 calls for Feb 2026). No real customer data is included.
 
 ## Built with
-Python, HTML, Gemma 3 4B IT (Google Colab)
+Python
+PyTorch + Hugging Face Transformers
+Gemma 3 4B IT (4-bit quantized, CUDA GPU)
+HTML
