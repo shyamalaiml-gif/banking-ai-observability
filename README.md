@@ -26,7 +26,7 @@ The pipeline is split into three scripts, so the rules stay fixed while new data
 
 | Script | Purpose | When to run |
 |---|---|---|
-| `obs_engine.py` | Fixed Judge, deterministic rules and policy rules (import only) | Never run directly; edit only to revise rules |
+| `obs_engine.py` | Fixed Judge, deterministic rules and policy rules  | Never run directly; edit only to revise rules |
 | `run_month.py` | Evaluates one month of call transcripts and saves the results | Every month |
 | `build_dashboard.py` | Rebuilds `dashboard.html` from all saved months | After every monthly run |
 
